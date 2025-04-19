@@ -67,7 +67,7 @@ TechInterviewMaster is a curated, open-source collection of interview questions,
   - Explore [Git trophee challenges](./Interview/GIT/Test/trophee.md)
   - Test your knowledge with [Git tags](./Interview/GIT/Tag/Git_Tags.md)
 - **💬 Ask & Discuss:**
-  - Open [issues](TechInterviewMaster/issues/issues) for doubts or topic requests
+  - Open [issues](https://github.com/iamAntimPal/TechInterviewMaster/issues) for doubts or topic requests
   - Share your solutions and tips with the community
 
 ---
@@ -107,7 +107,7 @@ This project is licensed under the terms of the [LICENSE](./LICENSE).
 
 ## 🌐 Contact & Community
 
-- Open an [issue](../../issues) for questions or suggestions
+- Open an [issue](https://github.com/iamAntimPal/TechInterviewMaster/issues) for questions or suggestions
 - Connect with contributors via GitHub
 - Watch, star, and share the repo to support the project!
 
