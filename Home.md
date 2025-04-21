@@ -1,6 +1,3 @@
-# 🌟 TechInterviewMaster Wiki
-
-Welcome to the TechInterviewMaster Wiki! This is your interactive guide to mastering technical interviews in Git, Python, and SQL. Explore, contribute, and join our growing community of learners and interview champions!
 
 <div align="center">
   <img height="25px" src="https://img.shields.io/github/stars/iamAntimPal/TechInterviewMaster?style=social" alt="GitHub stars">
@@ -13,6 +10,11 @@ Welcome to the TechInterviewMaster Wiki! This is your interactive guide to maste
   <img height="25px" src="https://img.shields.io/github/last-commit/iamAntimPal/TechInterviewMaster"/>
   <a href="https://wakatime.com/badge/user/f1f7c244-1d72-4129-94b7-6b4d1972b55a/project/c0a0249d-de59-4cbe-aa51-68012ee6f377"><img height="25px"src="https://wakatime.com/badge/user/f1f7c244-1d72-4129-94b7-6b4d1972b55a/project/c0a0249d-de59-4cbe-aa51-68012ee6f377.svg" alt="wakatime"></a>
 </div>
+
+# 🌟 TechInterviewMaster Wiki
+
+Welcome to the TechInterviewMaster Wiki! This is your interactive guide to mastering technical interviews in Git, Python, and SQL. Explore, contribute, and join our growing community of learners and interview champions!
+
 ---
 
 ## 🧭 Quick Navigation
