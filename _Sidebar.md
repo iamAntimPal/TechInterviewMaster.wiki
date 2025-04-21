@@ -36,16 +36,16 @@ Welcome! Use this sidebar to quickly navigate and explore all the resources in T
   - [All Programs](./Interview/Python/Solutions/140%2B%20Basic%20Python%20Programs/)
 
 - **SQL**
-  - [PDFs](./Interview/SQL/PDF%20Files/SQL%20Interview.pdf)
+  - [PDFs](https://github.com/iamAntimPal/TechInterviewMaster/tree/main/Interview/SQL/PDF%20Files)
 
 ---
 
 ## 🏆 Interactive & Community
 
-- [💬 Open Issues](../../issues)
-- [✨ Good First Issues](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-- [⭐ Star the Repo](../../stargazers)
-- [👥 Contributors](../../graphs/contributors)
+- [💬 Open Issues](https://github.com/iamAntimPal/TechInterviewMaster/issues?q=is%3Aissue%20state%3Aopen)
+- [✨ Good First Issues](https://github.com/iamAntimPal/TechInterviewMaster/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22)
+- [⭐ Star the Repo](https://github.com/iamAntimPal/TechInterviewMaster/stargazers)
+- [👥 Contributors](https://github.com/iamAntimPal/TechInterviewMaster/blob/main/CONTRIBUTING.md)
 
 ---
 
